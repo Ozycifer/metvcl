@@ -4,8 +4,8 @@ import type { Metadata } from "next"
 import { ThemeProvider } from "@/components/theme-provider"
 
 export const metadata: Metadata = {
-  title: "Anime Sunset Profile",
-  description: "Personal profile with Japanese high school anime sunset aesthetic",
+  title: "Acerus",
+  description: "Hihi",
     generator: 'v0.dev'
 }
 

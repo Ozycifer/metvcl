@@ -4,7 +4,7 @@ import { useState, useEffect } from "react"
 import Image from "next/image"
 import Link from "next/link"
 import { motion, AnimatePresence } from "framer-motion"
-import { BookOpen, Mail, Github, Twitter, Linkedin, Menu, X, User, Code, Send, MessageCircle } from "lucide-react"
+import { BookOpen, Mail, Github, Twitter, Linkedin, Menu, X, User, Code, Send, MessageCircle,Facebook,Instagram } from "lucide-react"
 import { ThemeToggle } from "@/components/theme-toggle"
 import { AnimatedText } from "@/components/animated-text"
 import { CherryBlossoms } from "@/components/cherry-blossoms"
@@ -38,7 +38,7 @@ export default function Home() {
         <div className="container mx-auto px-4 py-3">
           <div className="flex items-center justify-between">
             <Link href="/" className="text-xl font-bold text-amber-200 hover:text-amber-100 transition-colors">
-              <span className="text-rose-300">夕暮れ</span>プロフィール
+              <span className="text-rose-300">Diep </span>Gia Bao
             </Link>
             <div className="hidden md:flex space-x-8">
               <Link
@@ -147,10 +147,10 @@ export default function Home() {
       <section className="relative min-h-[90vh] flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0 z-0">
           <Image
-            src="/placeholder.svg?height=1080&width=1920"
+            src="/background.png"
             alt="Sunset classroom"
             fill
-            className="object-cover opacity-90 dark:opacity-60"
+            className="object-cover opacity-50 dark:opacity-60"
             priority
           />
           <div className="absolute inset-0 bg-gradient-to-t from-amber-50 via-amber-100/30 to-transparent dark:from-slate-900 dark:via-indigo-950/40 dark:to-transparent"></div>
@@ -162,7 +162,7 @@ export default function Home() {
         <div className="container mx-auto px-4 z-10 text-center">
           <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: 0.8 }} className="mb-8">
             <AnimatedText
-              text="Welcome to My Profile"
+              text="Welcome To My Profile"
               className="text-4xl md:text-6xl font-bold text-amber-900 dark:text-amber-200 mb-4 drop-shadow-md"
               type="word"
               delay={0.2}
@@ -185,10 +185,10 @@ export default function Home() {
             <div className="relative w-48 h-48 mx-auto">
               <div className="absolute inset-0 rounded-full bg-amber-300 dark:bg-amber-400/30 blur-md animate-pulse"></div>
               <div className="relative w-full h-full rounded-full overflow-hidden border-4 border-white dark:border-slate-700 shadow-lg z-10">
-                <Image src="/placeholder.svg?height=400&width=400" alt="Profile avatar" fill className="object-cover" />
+                <Image src="/lmaovcl.jpg" alt="Profile avatar" fill className="object-cover" />
               </div>
             </div>
-            <h2 className="text-2xl font-bold text-amber-900 dark:text-amber-200 mt-4">Your Name</h2>
+            <h2 className="text-2xl font-bold text-amber-900 dark:text-amber-200 mt-4">Acerus</h2>
             <p className="text-lg text-amber-800 dark:text-amber-300 mt-2">Web Developer & Designer</p>
           </motion.div>
 
@@ -229,7 +229,7 @@ export default function Home() {
                 </h3>
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
                   <motion.a
-                    href="mailto:email@example.com"
+                    href="mailto:giabaophamdiep@gmail.com"
                     className="flex flex-col items-center p-4 bg-amber-100/50 dark:bg-slate-700/50 rounded-lg hover:bg-amber-200/50 dark:hover:bg-slate-600/50 transition-colors"
                     whileHover={{ scale: 1.05 }}
                     whileTap={{ scale: 0.95 }}
@@ -239,10 +239,10 @@ export default function Home() {
                   >
                     <Mail className="h-8 w-8 text-amber-600 dark:text-amber-400 mb-2" />
                     <span className="text-amber-900 dark:text-amber-200">Email</span>
-                    <span className="text-amber-700 dark:text-amber-300 text-sm mt-1">email@example.com</span>
+                    <span className="text-amber-700 dark:text-amber-300 text-sm mt-1">giabaophamdiep@gmail.com</span>
                   </motion.a>
                   <motion.a
-                    href="https://github.com"
+                    href="https://www.facebook.com/yah.bw4o/"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="flex flex-col items-center p-4 bg-amber-100/50 dark:bg-slate-700/50 rounded-lg hover:bg-amber-200/50 dark:hover:bg-slate-600/50 transition-colors"
@@ -252,12 +252,12 @@ export default function Home() {
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ delay: 0.2 }}
                   >
-                    <Github className="h-8 w-8 text-amber-600 dark:text-amber-400 mb-2" />
-                    <span className="text-amber-900 dark:text-amber-200">GitHub</span>
-                    <span className="text-amber-700 dark:text-amber-300 text-sm mt-1">@username</span>
+                    <Facebook className="h-8 w-8 text-amber-600 dark:text-amber-400 mb-2" />
+                    <span className="text-amber-900 dark:text-amber-200">Facebook</span>
+                    <span className="text-amber-700 dark:text-amber-300 text-sm mt-1">Bao Bao</span>
                   </motion.a>
                   <motion.a
-                    href="https://discord.com"
+                    href="https://www.instagram.com/acerus._/"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="flex flex-col items-center p-4 bg-amber-100/50 dark:bg-slate-700/50 rounded-lg hover:bg-amber-200/50 dark:hover:bg-slate-600/50 transition-colors"
@@ -267,9 +267,9 @@ export default function Home() {
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ delay: 0.3 }}
                   >
-                    <MessageCircle className="h-8 w-8 text-amber-600 dark:text-amber-400 mb-2" />
-                    <span className="text-amber-900 dark:text-amber-200">Discord</span>
-                    <span className="text-amber-700 dark:text-amber-300 text-sm mt-1">username#0000</span>
+                    <Instagram className="h-8 w-8 text-amber-600 dark:text-amber-400 mb-2" />
+                    <span className="text-amber-900 dark:text-amber-200">Instagram</span>
+                    <span className="text-amber-700 dark:text-amber-300 text-sm mt-1">acerus._</span>
                   </motion.a>
                 </div>
               </div>
@@ -309,7 +309,7 @@ export default function Home() {
                     specialize in creating responsive, user-friendly websites and applications.
                   </p>
                   <div className="bg-white dark:bg-slate-700 p-4 rounded-lg border border-amber-100 dark:border-slate-600 italic text-amber-700 dark:text-amber-300">
-                    <p>"The future belongs to those who believe in the beauty of their dreams."</p>
+                    <p>"May con ga biet cai deo gi ve nghe thuat."</p>
                   </div>
                 </div>
               </div>
@@ -422,15 +422,15 @@ export default function Home() {
               }}
             >
               <div className="h-48 bg-amber-200 dark:bg-amber-900/30 relative">
-                <Image src="/placeholder.svg?height=400&width=600" alt="Project 1" fill className="object-cover" />
+                <Image src="/cryy.webp" alt="Project 1" fill className="object-cover" />
                 <div className="absolute top-2 right-2 bg-amber-500 text-white px-2 py-1 rounded-lg text-xs">
                   Featured
                 </div>
               </div>
               <div className="p-6">
-                <h3 className="text-xl font-bold text-amber-900 dark:text-amber-200 mb-2">Project Name</h3>
+                <h3 className="text-xl font-bold text-amber-900 dark:text-amber-200 mb-2">Project </h3>
                 <p className="text-amber-800 dark:text-amber-300 mb-4">
-                  A brief description of the project and what technologies were used.
+                  Loading.
                 </p>
                 <div className="flex flex-wrap gap-2 mb-4">
                   <span className="bg-amber-100 dark:bg-slate-700 text-amber-800 dark:text-amber-300 px-2 py-1 rounded-full text-xs">
@@ -472,12 +472,12 @@ export default function Home() {
               }}
             >
               <div className="h-48 bg-amber-200 dark:bg-amber-900/30 relative">
-                <Image src="/placeholder.svg?height=400&width=600" alt="Project 2" fill className="object-cover" />
+                <Image src="/cryy.webp" alt="Project 2" fill className="object-cover" />
               </div>
               <div className="p-6">
-                <h3 className="text-xl font-bold text-amber-900 dark:text-amber-200 mb-2">Project Name</h3>
+                <h3 className="text-xl font-bold text-amber-900 dark:text-amber-200 mb-2">Project </h3>
                 <p className="text-amber-800 dark:text-amber-300 mb-4">
-                  A brief description of the project and what technologies were used.
+                 Loading.
                 </p>
                 <div className="flex flex-wrap gap-2 mb-4">
                   <span className="bg-amber-100 dark:bg-slate-700 text-amber-800 dark:text-amber-300 px-2 py-1 rounded-full text-xs">
@@ -516,7 +516,7 @@ export default function Home() {
       <footer className="bg-amber-100/50 dark:bg-slate-900/80 py-8 border-t border-amber-200/50 dark:border-amber-900/30">
         <div className="container mx-auto px-4 text-center">
           <p className="text-amber-800 dark:text-amber-300">
-            &copy; {new Date().getFullYear()} Your Name | Made with 💖
+            &copy; {new Date().getFullYear()} Diep Gia Bao | Made with 💖
           </p>
           <div className="flex justify-center space-x-4 mt-4">
             <a
