@@ -17,7 +17,7 @@ export function MusicPlayer() {
     setIsMounted(true)
 
     // Create audio element
-    audioRef.current = new Audio("/placeholder-audio.mp3")
+    audioRef.current = new Audio("/musicbackground.mp3")
     audioRef.current.loop = true
     audioRef.current.volume = 0.3
 
