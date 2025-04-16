@@ -520,25 +520,25 @@ export default function Home() {
           </p>
           <div className="flex justify-center space-x-4 mt-4">
             <a
-              href="#"
+              href="https://github.com/Ozycifer"
               className="text-amber-600 dark:text-amber-400 hover:text-amber-700 dark:hover:text-amber-300 transition-colors"
             >
               <Github className="h-5 w-5" />
               <span className="sr-only">GitHub</span>
             </a>
             <a
-              href="#"
+              href="https://www.facebook.com/yah.bw4o/"
               className="text-amber-600 dark:text-amber-400 hover:text-amber-700 dark:hover:text-amber-300 transition-colors"
             >
-              <Twitter className="h-5 w-5" />
-              <span className="sr-only">Twitter</span>
+              <Facebook className="h-5 w-5" />
+              <span className="sr-only">Facebook</span>
             </a>
             <a
-              href="#"
+              href="https://www.instagram.com/acerus._/"
               className="text-amber-600 dark:text-amber-400 hover:text-amber-700 dark:hover:text-amber-300 transition-colors"
             >
-              <Linkedin className="h-5 w-5" />
-              <span className="sr-only">LinkedIn</span>
+              <Instagram className="h-5 w-5" />
+              <span className="sr-only">Instagram</span>
             </a>
             <a
               href="#"

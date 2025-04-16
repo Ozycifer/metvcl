@@ -271,7 +271,7 @@ export function FlanCatMascot() {
               transition={{ duration: 0.3 }}
             >
               <div className="relative">
-                <span>Mèo bánh flan! ✨</span>
+                <span>Meo meo meo! ✨</span>
                 <div
                   className={`absolute -bottom-4 right-0 w-4 h-4 ${
                     isDark ? "bg-slate-800" : "bg-white"
