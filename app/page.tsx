@@ -188,7 +188,7 @@ export default function Home() {
                 <Image src="/lmaovcl.jpg" alt="Profile avatar" fill className="object-cover" />
               </div>
             </div>
-            <h2 className="text-2xl font-bold text-amber-900 dark:text-amber-200 mt-4">Acerus</h2>
+            <h2 className="text-2xl font-bold text-amber-900 dark:text-amber-200 mt-4">V1oleaf</h2>
             <p className="text-lg text-amber-800 dark:text-amber-300 mt-2">Web Developer & Designer</p>
           </motion.div>
 
